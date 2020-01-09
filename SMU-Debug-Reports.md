@@ -353,3 +353,51 @@
   ]
 }
 ```
+### 15
+```json
+{
+  "CpuId": "830F10",
+  "CpuName": "AMD EPYC 7272 12-Core Processor",
+  "MbVendor": "Supermicro",
+  "MbName": "H11SSL-i",
+  "BiosVersion": "2.0a",
+  "SmuVersion": "36.74.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10500",
+      "RspAddress": "0x03B1054C",
+      "ArgAddress": "0x03B10998"
+    },
+    {
+      "MsgAddress": "0x03B10508",
+      "RspAddress": "0x03B10554",
+      "ArgAddress": "0x03B109A0"
+    },
+    {
+      "MsgAddress": "0x03B10510",
+      "RspAddress": "0x03B1055C",
+      "ArgAddress": "0x03B109A8"
+    },
+    {
+      "MsgAddress": "0x03B10518",
+      "RspAddress": "0x03B10564",
+      "ArgAddress": "0x03B109B0"
+    },
+    {
+      "MsgAddress": "0x03B10524",
+      "RspAddress": "0x03B10570",
+      "ArgAddress": "0x03B10A40"
+    },
+    {
+      "MsgAddress": "0x03B10528",
+      "RspAddress": "0x03B10574",
+      "ArgAddress": "0x03B10A60"
+    },
+    {
+      "MsgAddress": "0x03B10530",
+      "RspAddress": "0x03B1057C",
+      "ArgAddress": "0x03B109C4"
+    }
+  ]
+}
+```
