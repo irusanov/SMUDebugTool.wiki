@@ -401,3 +401,36 @@
   ]
 }
 ```
+### 16
+```json
+{
+  "CpuId": "830F10",
+  "CpuName": "AMD 100-000000011-11",
+  "MbVendor": "ASRock",
+  "MbName": "TRX40 Taichi",
+  "BiosVersion": "L1.23A",
+  "SmuVersion": "36.15.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10520",
+      "RspAddress": "0x03B1056C",
+      "ArgAddress": "0x03B109B8"
+    },
+    {
+      "MsgAddress": "0x03B10524",
+      "RspAddress": "0x03B10570",
+      "ArgAddress": "0x03B10A40"
+    },
+    {
+      "MsgAddress": "0x03B10528",
+      "RspAddress": "0x03B10574",
+      "ArgAddress": "0x03B10A60"
+    },
+    {
+      "MsgAddress": "0x03B10530",
+      "RspAddress": "0x03B1057C",
+      "ArgAddress": "0x03B109C4"
+    }
+  ]
+}
+```
