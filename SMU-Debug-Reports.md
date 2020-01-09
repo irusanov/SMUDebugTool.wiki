@@ -1,4 +1,4 @@
-# Debug reports created with the tool
+## Debug reports created with the tool
 
 ### 1
 ```json
@@ -309,5 +309,47 @@
 ```
 ### 13
 ```json
-
+{
+  "CpuId": "800F82",
+  "CpuName": "AMD Ryzen 5 2600 Six-Core Processor",
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "TUF B350M-PLUS GAMING",
+  "BiosVersion": "5222",
+  "SmuVersion": "43.22.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B1051C",
+      "RspAddress": "0x03B10568",
+      "ArgAddress": "0x03B10590"
+    }
+  ]
+}
+```
+### 14
+```json
+{
+  "CpuId": "870F10",
+  "CpuName": "AMD Ryzen 7 3700X 8-Core Processor",
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "TUF GAMING X570-PLUS (WI-FI)",
+  "BiosVersion": "1405",
+  "SmuVersion": "46.54.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10524",
+      "RspAddress": "0x03B10570",
+      "ArgAddress": "0x03B10A40"
+    },
+    {
+      "MsgAddress": "0x03B10528",
+      "RspAddress": "0x03B10574",
+      "ArgAddress": "0x03B10A60"
+    },
+    {
+      "MsgAddress": "0x03B10530",
+      "RspAddress": "0x03B1057C",
+      "ArgAddress": "0x03B109C4"
+    }
+  ]
+}
 ```
