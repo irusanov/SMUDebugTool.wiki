@@ -434,3 +434,25 @@
   ]
 }
 ```
+
+### 17
+```json
+{
+  "AppVersion": "1.2.2.0",
+  "OSVersion": "Microsoft Windows 10 Pro",
+  "CpuId": "800F82",
+  "CpuCodeName": "PinnacleRidge",
+  "CpuName": "AMD Ryzen 7 2700X Eight-Core Processor",
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "ROG CROSSHAIR VII HERO",
+  "BiosVersion": "1002",
+  "SmuVersion": "43.20.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B1051C",
+      "RspAddress": "0x03B10568",
+      "ArgAddress": "0x03B10590"
+    }
+  ]
+}
+```
