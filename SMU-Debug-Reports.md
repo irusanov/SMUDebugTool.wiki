@@ -456,3 +456,73 @@
   ]
 }
 ```
+
+### 18
+```json
+{
+  "AppVersion": "1.2.5.0",
+  "OSVersion": "Microsoft Windows 10 Pro",
+  "CpuId": "800F82",
+  "CpuCodeName": "PinnacleRidge",
+  "CpuName": "AMD Ryzen 5 1600 Six-Core Processor",
+  "MbVendor": "Micro-Star International Co., Ltd",
+  "MbName": "B450 TOMAHAWK (MS-7C02)",
+  "BiosVersion": "1.D0",
+  "SmuVersion": "43.24.00",
+  "Mailboxes": []
+}
+
+```
+
+### 19
+```json
+{
+  "CpuId": "870F10",
+  "CpuName": "AMD Ryzen 9 3950X 16-Core Processor",
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "ROG CROSSHAIR VIII HERO (WI-FI)",
+  "BiosVersion": "1201",
+  "SmuVersion": "46.54.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10524",
+      "RspAddress": "0x03B10570",
+      "ArgAddress": "0x03B10A40"
+    },
+    {
+      "MsgAddress": "0x03B10528",
+      "RspAddress": "0x03B10574",
+      "ArgAddress": "0x03B10A60"
+    },
+    {
+      "MsgAddress": "0x03B10530",
+      "RspAddress": "0x03B1057C",
+      "ArgAddress": "0x03B109C4"
+    }
+  ]
+}
+
+```
+
+### 20
+```json
+{
+  "AppVersion": "1.2.1.0",
+  "OSVersion": "Microsoft Windows 10 Pro",
+  "CpuId": "810F81",
+  "CpuCodeName": "Picasso",
+  "CpuName": "AMD Athlon 3000G with Radeon Vega Graphics",
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "ROG STRIX B450-F GAMING",
+  "BiosVersion": "3003",
+  "SmuVersion": "37.36.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10A20",
+      "RspAddress": "0x03B10A80",
+      "ArgAddress": "0x03B10A88"
+    }
+  ]
+}
+
+```
