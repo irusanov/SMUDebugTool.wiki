@@ -526,3 +526,44 @@
 }
 
 ```
+
+###21
+```json
+{
+  "AppVersion": "1.2.7.0",
+  "OSVersion": "Microsoft Windows 10 Pro",
+  "CpuId": "870F10",
+  "CpuCodeName": "Matisse",
+  "CpuName": "AMD Ryzen 9 3900X 12-Core Processor",
+  "ExtendedModel": "00000071",
+  "PackageType": 2,
+  "CCDCount": 2,
+  "CCXCount": 4,
+  "NumCoresInCCX": 3,
+  "FusedCoreCount": 12,
+  "PhysicalCoreCount": 16,
+  "Threads": 24,
+  "MbVendor": "ASUSTeK COMPUTER INC.",
+  "MbName": "CROSSHAIR VI HERO",
+  "BiosVersion": "7803",
+  "Microcode": "08701021",
+  "SmuVersion": "46.62.00",
+  "Mailboxes": [
+    {
+      "MsgAddress": "0x03B10524",
+      "RspAddress": "0x03B10570",
+      "ArgAddress": "0x03B10A40"
+    },
+    {
+      "MsgAddress": "0x03B10528",
+      "RspAddress": "0x03B10574",
+      "ArgAddress": "0x03B10A60"
+    },
+    {
+      "MsgAddress": "0x03B10530",
+      "RspAddress": "0x03B1057C",
+      "ArgAddress": "0x03B109C4"
+    }
+  ]
+}
+```
